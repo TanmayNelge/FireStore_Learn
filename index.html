@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/5.0.3/firebase-firestore.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+        <h1>Cloud Cafe</h1>
+
+        <div class="content">
+
+            <form id="add-cafe-form">
+                <input type="text" id="name" placeholder="Cafe name" required>
+                <input type="text" id="city" placeholder="Cafe City" required>
+                <button type="submit">Add Cafe</button>
+            </form>
+
+            <ul id="cafe-list"></ul>
+
+        </div>
+
+        <script>
+            // Initialize Firebase
+            const firebaseConfig = {
+            apiKey: "AIzaSyANQOrpO_ZT_tR-IKVjWmz8SYhugiJ9d7g",
+            authDomain: "trial-99e2a.firebaseapp.com",
+            projectId: "trial-99e2a",
+            storageBucket: "trial-99e2a.firebasestorage.app",
+            messagingSenderId: "199626098964",
+            appId: "1:199626098964:web:4ae52ba6f84e003b19da01",
+            measurementId: "G-JZYM4H8S8N"
+            };
+            firebase.initializeApp(firebaseConfig);
+            const db = firebase.firestore();
+            db.settings({ timestampsInSnapshots: true }); 
+        </script>
+        <script src="app.js"></script>
+    </body>
+</html>
